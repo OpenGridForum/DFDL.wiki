@@ -1,7 +1,7 @@
 
 #  [ANNOUNCE] Apache Daffodil (incubating) 3.0.0 Released
 
-Added by Michael Beckerle about 2 hours ago
+Added by Michael Beckerle 2020-11-23
 
 The Apache Daffodil (incubating) community is pleased to announce the
 release of version 3.0.0.
@@ -44,13 +44,13 @@ indicate that the project has yet to be fully endorsed by the ASF.
 
 # Latest DFDL WG Call
 
-Added by Steve Hanson 11 days ago
+Added by Steve Hanson 2020-11-12
 
 Minutes from call on 2020-11-12 may be found at https://redmine.ogf.org/dmsf_files/13628?download=
 
 # DFDL Spec Public Comment Period
 
-Added by Michael Beckerle 23 days ago
+Added by Michael Beckerle 2020-10-31
 
 Official announcement of this milestone, and links for the public commenting are in the thread below from Greg Newby, OGF Standards Editor
 
@@ -74,7 +74,7 @@ All contributions are subject to the OGF community guidelines as described in th
 
 # ApacheCon 2020 Talk: Kill the Data Format Problem
 
-Added by Michael Beckerle about 1 month ago
+Added by Michael Beckerle about 2020-10-21
 
 ApacheCon 2020 was a virtual conference this year. Mike Beckerle gave a talk about DFDL/Daffodil entitled "Kill the Data Format Problem" a recording of which is available on youtube via this link:
 https://s.apache.org/apachecon-2020-kill-the-data-format-problem.
@@ -83,7 +83,7 @@ The cybersecurity use case for DFDL is described starting at time 18:12, which e
 
 # Apache Daffodil (incubating) 2.7.0 Released
 
-Added by Michael Beckerle 4 months ago
+Added by Michael Beckerle 2020-07-15
 
 The Apache Daffodil (incubating) community is pleased to announce the release of version 2.7.0.
 
@@ -104,7 +104,7 @@ The Apache Daffodil Team
 
 # Apache Daffodil (incubating) 2.6.0 Released
 
-Added by Michael Beckerle 7 months ago
+Added by Michael Beckerle 2020-04-24
 
 The Apache Daffodil (incubating) community is pleased to announce the
 release of version 2.6.0.
@@ -147,7 +147,7 @@ indicate that the project has yet to be fully endorsed by the ASF.
 
 # Apache Daffodil 2.5.0 (Incubating) Released
 
-Added by Michael Beckerle 11 months ago
+Added by Michael Beckerle 2020-01-13
 
 The Apache Daffodil (incubating) community is pleased to announce the
 release of version 2.5.0.
@@ -182,7 +182,7 @@ The Apache Daffodil Team
 
 # Announcement: Apache Daffodil (Incubating) 2.4.0
 
-Added by Michael Beckerle over 1 year ago
+Added by Michael Beckerle 2019-07-12
 
 The Apache Daffodil (incubating) community is pleased to announce the
 release of version 2.4.0.
@@ -215,7 +215,7 @@ https://daffodil.apache.org/
 
 # ApacheCon NA 2019 Presentation featuring DFDL & IoT
 
-Added by Michael Beckerle over 1 year ago
+Added by Michael Beckerle 2019-07-12
 
 DFDL is getting attention in the industrial control / IoT space.
 
@@ -227,7 +227,7 @@ https://www.apachecon.com/acna19/s/#/scheduledEvent/1081
 
 # New DFDL Tutorial Materials
 
-Added by Michael Beckerle over 1 year ago
+Added by Michael Beckerle 2019-06-28
 
 A body of new DFDL tutorial materials have been published at
 
@@ -243,7 +243,7 @@ Lab exercises to help learn DFDL are included as well.
 
 # How IBM® z/Transaction Processing Facility makes use of DFDL
 
-Added by Steve Hanson over 1 year ago
+Added by Steve Hanson 2019-05-29
 
 IBM® z/Transaction Processing Facility (z/TPF) is a high-volume, high-throughput transaction processor, that can handle large, continuous loads of transactions across geographically dispersed networks. z/TPF is also an operating system and a unique database, all designed to work together as one system. The z/TPF database and other data formats are highly optimized for transactional workloads, but this can present challenges for other platforms to consume z/TPF data. Data Format Description Language (DFDL) has proven itself to be a robust solution in describing data formats such that the data can be easily consumed by other platforms or from other platforms. DFDL has also proven itself to be very useful in solving data transformation problems. As such, z/TPF has made extensive use of IBM's implementation of DFDL to solve several challenges in an open and extensible manner. Further, z/TPF has created a high performance DFDL parser that is specialized for data formats used by z/TPF.
 ## Rapid REST Service Enablement
@@ -264,10 +264,10 @@ z/TPF customers want to progressively modernize their applications by adding new
 ## Quickly Creating New Performance Monitoring Tooling
 
 IBM has implemented various z/TPF performance monitoring tools to aid customers in understanding how their z/TPF systems are running. Some of this tooling now leverages DFDL. For performance reasons, the z/TPF system streams the data in a raw binary format to some media for post processing. This raw data is then consumed by a remote system leveraging IBM DFDL and JAXB to directly convert the binary data into Java objects for further analysis. This is entirely accomplished without writing any parsing code, which substantially reduces the time required to code, test and deliver complex solutions that rely on binary z/TPF data.
-Easy Conversion to Standard Data Formats
+## Easy Conversion to Standard Data Formats
 
 z/TPF has found other ways of using DFDL on the system. For example, a tool was written very quickly to dump in memory tables to a CSV file simply by having a DFDL file that described the in-memory table. This provides an easily produced set of diagnostic data in a standard format. DFDL can also be used to format memory for other tooling uses. And as already mentioned, DFDL has a breadth of uses in being able to transform or serialize binary data to and from JSON, XML, etc.
-Summary
+## Summary
 
 DFDL has become a cornerstone of z/TPF to consume, exchange, and transform data. The DFDL and z/TPF infrastructure provides tremendous development and maintenance efficiencies along with quality improvements for IBM and our customers.
 
@@ -275,7 +275,7 @@ Bradd Kadlecik (IBM z/TPF)
 
 # DFDL talk at ApacheCon 2018 Montreal
 
-Added by Michael Beckerle about 2 years ago
+Added by Michael Beckerle 2018-09-27
 
 On Wednesday Sept 26, Mike Beckerle presented DFDL and the Apache Daffodil (Incubating) project which implements DFDL, at the annual ApacheCon North-America conference which was held in at the Marriott Chateau Champlain Hotel, in Montreal, Quebec, Canada.
 
@@ -285,7 +285,7 @@ The audio is here: https://s.apache.org/apacheconNA2018-dfdl-audio
 
 # Announcing Apache Daffodil (Incubating) release 2.2.0
 
-Added by Michael Beckerle about 2 years ago
+Added by Michael Beckerle 2018-09-05
 
 The Apache Daffodil (incubating) community is pleased to announce the release of version 2.2.0.
 
@@ -304,7 +304,7 @@ The Apache Daffodil Team
 
 # Apache Daffodil (incubating) 2.1.0 released
 
-Added by Michael Beckerle over 2 years ago
+Added by Michael Beckerle 2018-05-16
 
 The Apache Daffodil (incubating) community is pleased to announce the
 release of version 2.1.0.
@@ -331,14 +331,14 @@ The Apache Daffodil Team
 
 # ESA announce DFDL4S++ implementation of DFDL 1.0
 
-Added by Steve Hanson over 2 years ago
+Added by Steve Hanson 2018-03-08
 
 Following on from their Java implementation DFDL4S, The European Space Agency have released a C++ version.
 See https://eop-cfi.esa.int/index.php/79-applications/213-new-release-announcement-dfdl4s-library-v1-0
 
 # Announcement: Daffodil 2.0.0 Released
 
-Added by Michael Beckerle about 3 years ago
+Added by Michael Beckerle 2017-09-06
 
 We are pleased to announce the release of Daffodil 2.0.0!
 
@@ -428,7 +428,7 @@ Thanks to everyone that has helped to make this milestone possible!
 
 # Announcing the third release candidate of Daffodil 2.0.0
 
-Added by Michael Beckerle over 3 years ago
+Added by Michael Beckerle 2017-07-25
 
 The Daffodil open source DFDL project team is
 pleased to announce the third release candidate of Daffodil 2.0.0!
@@ -475,7 +475,7 @@ The Daffodil Team
 
 # DFDL Schema for NITF Image file format
 
-Added by Michael Beckerle almost 4 years ago
+Added by Michael Beckerle 2017-01-12
 
 Tresys Technology is pleased to announce the release of a DFDL schema to
 describe MIL-STD-2500C: National Imagery Transmission Format, more
@@ -492,7 +492,7 @@ development snapshots newer than 2017-01-12 can also be used.)
 
 # Daffodil now runs NACHA DFDL Schema
 
-Added by Michael Beckerle almost 4 years ago
+Added by Michael Beckerle 2017-01-11
 
 Tresys Technology is pleased to announce that the Daffodil open source DFDL implementation is now able to run the NACHA Electronic Payment messages DFDL schema.
 
@@ -504,7 +504,7 @@ The NACHA Electronic Payment messages DFDL schema was originally created and tes
 
 # Daffodil 2.0.0 - Release Announcement
 
-Added by Michael Beckerle about 4 years ago
+Added by Michael Beckerle 2016-09-28
 
 Tresys and the Daffodil project are pleased to announce the first
 release candidate of Daffodil 2.0.0, the open source implementation
@@ -547,7 +547,7 @@ On behalf of the Daffodil team,
 
 # Unparsing - that's what we call it
 
-Added by Michael Beckerle over 4 years ago
+Added by Michael Beckerle 2016-06-07
 
 Everyone agrees about the term "parsing", but the inverse of that, well there has been some controversy. Some people use the term "serialization", others prefer "marshalling". In DFDL we have long used the term "unparsing", but somehow that made people uncomfortable in that it felt like we were making up words that didn't really exist.
 
@@ -557,7 +557,7 @@ These aren't the Oxford English dictionary, but they represent sufficient usage 
 
 # Daffodil 1.0 DFDL Implementation Released
 
-Added by Michael Beckerle over 5 years ago
+Added by Michael Beckerle 2015-03-03
 
 Tresys Technology, LLC is pleased to announce the release of Daffodil
 1.0! Binaries are available at:
@@ -651,7 +651,7 @@ Thanks to everyone that has helped to make this milestone possible!
 
 # Experience document - bitOrder and MIL-STD-2045 - updated.
 
-Added by Michael Beckerle over 5 years ago
+Added by Michael Beckerle 2015-02-24
 
 Some public comments were received on this document, and it has been updated accordingly, and is now published as [GFD 216].
 
@@ -659,7 +659,7 @@ This document summarizes the changes to DFDL motivated by the MIL-STD-2045 forma
 
 # DFDL Schema for MIL-STD-2045 binary message header - updated
 
-Added by Michael Beckerle almost 6 years ago
+Added by Michael Beckerle 2014-12-02
 
 This schema has been updated based on thorough review of the original version. The result is greatly superior. It is far simpler now, and is a much better illustration of how to use the dfdl:bitOrder property, which was added to DFDL in order to support this sort of dense binary data formats.
 
@@ -669,7 +669,7 @@ This DFDL schema can be used with the Daffodil DFDL implementation -- where the 
 
 # DFDL schemas for vCard
 
-Added by Steve Hanson about 6 years ago
+Added by Steve Hanson 2014-11-05
 
 A new repository has been added to the DFDLSchemas GitHub website which contains DFDL schemas for the vCard standard.
 
@@ -681,13 +681,13 @@ Full details in the repository readme at https://github.com/DFDLSchemas/vCard.
 
 # Updated DFDL 1.0 Specification published
 
-Added by Steve Hanson about 6 years ago
+Added by Steve Hanson 2014-11-05
 
 The updated DFDL 1.0 specification is http://www.ogf.org/documents/GFD.207.pdf. This obsoletes the original specification GFD.174. Also published are two DFDL experience documents http://www.ogf.org/documents/GFD.214.pdf and http://www.ogf.org/documents/GFD.215.pdf.
 
 # DFDL Experience document 'Bit Order' is in public comment
 
-Added by Steve Hanson about 6 years ago
+Added by Steve Hanson 2014-09-18
 
 Modeling a MIL-STD-2045 header in DFDL v1.0 is not possible without the addition of new capabilities for specifying bit order and non-standard encodings. There are many related military-standard binary data formats which are similar, and so cannot be modeled in DFDL.This document describes the new properties and property values that are required to successfully model this format.
 
@@ -695,7 +695,7 @@ Document and comment forum here: shttp://redmine.ogf.org/projects/editor-pubcom/
 
 # DFDL PCAP Schema Updated
 
-Added by Michael Beckerle over 6 years ago
+Added by Michael Beckerle 2014-07-31
 
 The DFDL PCAP (packet capture) schema has been updated:
 
@@ -708,7 +708,7 @@ See https://github.com/DFDLSchemas/PCAP
 
 # DFDL Schema for MIL-STD-2045 binary message header
 
-Added by Michael Beckerle over 6 years ago
+Added by Michael Beckerle 2014-07-31
 
 A preliminary version of a DFDL Schema for MIL-STD-2045 is now available on the github DFDL Schemas site.
 
@@ -722,7 +722,7 @@ The schema is available at https://github.com/DFDLSchemas/mil-std-2045
 
 # DFDL schemas for 4690 Tlog
 
-Added by Steve Hanson over 6 years ago
+Added by Steve Hanson 2014-07-31
 
 The repository in DFDLSchemas GitHub which contains DFDL schemas for the Toshiba Commerce (formerly IBM) 4690 Transaction Log (Tlog) point-of-sale format has been updated.
 
@@ -736,7 +736,7 @@ Full details in the repository readme at https://github.com/DFDLSchemas/IBM4690-
 
 # DFDL schemas for ISO 8583
 
-Added by Steve Hanson over 6 years ago
+Added by Steve Hanson 2014-05-14
 
 The repository in DFDLSchemas GitHub which contains DFDL schemas for the ISO 8583 standard has been updated.
 
@@ -750,7 +750,7 @@ Full details in the repository readme at https://github.com/DFDLSchemas/ISO8583.
 
 # DFDL schemas for UN/EDIFACT
 
-Added by Steve Hanson over 6 years ago
+Added by Steve Hanson 2014-03-05
 
 A new repository has been added to the DFDLSchemas GitHub website which contains DFDL schemas for the UN/EDIFACT standard.
 
@@ -772,7 +772,7 @@ Full details in the repository readme at https://github.com/DFDLSchemas/EDIFACT.
 
 # DFDL Schemas web community
 
-Added by Steve Hanson almost 8 years ago
+Added by Steve Hanson 2013-01-30
 
 Our public DFDL schemas web community is now live. The first DFDL schemas are up there, others will follow. Anybody can download and use the schemas subject to accompanying license. Anybody can apply to the DFDL WG to create a repository for a new format, or to contribute to an existing repository.
 
