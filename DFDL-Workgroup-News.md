@@ -1,4 +1,11 @@
 
+# Latest DFDL WG Call
+
+Updated by Steve Hanson 2021-01-07
+
+Minutes from call on 2021-01-07 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-01-07_DFDL-WG-Call.pdf
+
+
 #  [ANNOUNCE] Apache Daffodil (incubating) 3.0.0 Released
 
 Added by Michael Beckerle 2020-11-23
@@ -41,12 +48,6 @@ making process have stabilized in a manner consistent with other
 successful ASF projects. While incubation status is not necessarily a
 reflection of the completeness or stability of the code, it does
 indicate that the project has yet to be fully endorsed by the ASF.
-
-# Latest DFDL WG Call
-
-Added by Steve Hanson 2020-11-12
-
-Minutes from call on 2020-11-12 may be found at https://redmine.ogf.org/dmsf_files/13628?download=
 
 # DFDL Spec Public Comment Period
 
