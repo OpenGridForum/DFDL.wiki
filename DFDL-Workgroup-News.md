@@ -1,9 +1,9 @@
 
 # Latest DFDL WG Call
 
-Updated by Steve Hanson 2021-01-07
+Updated by Steve Hanson 2021-02-18
 
-Minutes from call on 2021-01-07 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-01-07_DFDL-WG-Call.pdf
+Minutes from call on 2021-02-18 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-02-18_DFDL-WG-Call.pdf
 
 
 #  [ANNOUNCE] Apache Daffodil (incubating) 3.0.0 Released
