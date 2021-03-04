@@ -1,3 +1,12 @@
+# Apache Daffodil DFDL Implementation Graduates to Apache Top Level Project Status
+
+The Apache Daffodil project, an Open Source implementation of DFDL v1.0, has graduated from the Apache Incubator, and is now an Apache Top Level Project. 
+
+You can read more about this here:
+
+- GlobeNewswire http://www.globenewswire.com/news-release/2021/03/04/2187212/0/en/The-Apache-Software-Foundation-Announces-Apache-Daffodil-as-a-Top-Level-Project.html
+
+- ASF "Foundation" blog https://s.apache.org/18vo
 
 # Latest DFDL WG Call
 
