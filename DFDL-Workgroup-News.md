@@ -1,4 +1,15 @@
+# DFDL v1.0 Spec is now Open Grid Forum Recommendation
+
+Added by Michael Beckerle 2021-03-04
+
+The Open Grid Forum has finalized the DFDL v1.0 Specification as an official "Recommendation". 
+
+The official PDF is here: http://www.ogf.org/documents/GFD.240.pdf
+
+
 # Apache Daffodil DFDL Implementation Graduates to Apache Top Level Project Status
+
+Added by Michael Beckerle 2021-03-04
 
 The Apache Daffodil project, an Open Source implementation of DFDL v1.0, has graduated from the Apache Incubator, and is now an Apache Top Level Project. 
 
