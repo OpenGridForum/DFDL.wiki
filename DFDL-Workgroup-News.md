@@ -1,3 +1,10 @@
+# Latest DFDL WG Call
+
+Updated by Steve Hanson 2021-03-23
+
+Minutes from call on 2021-03-18 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-03-18_DFDL-WG-Call.pdf
+
+
 # DFDL v1.0 Spec is now Open Grid Forum Recommendation
 
 Added by Michael Beckerle 2021-03-04
@@ -18,13 +25,6 @@ You can read more about this here:
 - GlobeNewswire http://www.globenewswire.com/news-release/2021/03/04/2187212/0/en/The-Apache-Software-Foundation-Announces-Apache-Daffodil-as-a-Top-Level-Project.html
 
 - ASF "Foundation" blog https://s.apache.org/18vo
-
-# Latest DFDL WG Call
-
-Updated by Steve Hanson 2021-02-18
-
-Minutes from call on 2021-02-18 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-02-18_DFDL-WG-Call.pdf
-
 
 #  [ANNOUNCE] Apache Daffodil (incubating) 3.0.0 Released
 
