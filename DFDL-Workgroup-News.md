@@ -1,8 +1,8 @@
 # Latest DFDL WG Call
 
-Updated by Steve Hanson 2021-03-23
+Updated by Steve Hanson 2021-04-15
 
-Minutes from call on 2021-03-18 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-03-18_DFDL-WG-Call.pdf
+Minutes from call on 2021-04-15 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-04-15_DFDL-WG-Call.pdf
 
 
 # DFDL v1.0 Spec is now Open Grid Forum Recommendation
