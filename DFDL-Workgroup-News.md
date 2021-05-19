@@ -1,3 +1,35 @@
+# Apache Daffodil Release 3.1.0
+
+Updated by Mike Beckerle 2021-05-19
+
+The Apache Daffodil community is pleased to announce the
+release of version 3.1.0 of its DFDL implementation.
+
+Notable changes in this release include a new C-code generation backend,
+Schematron validation, variable improvements, improved SAX conformance
+and performance, and miscellaneous bug fixes/improvements.
+
+Detailed release notes and downloads are available at:
+
+https://daffodil.apache.org/releases/3.1.0/
+
+Apache Daffodil is an open-source implementation of the DFDL
+specification that uses DFDL data descriptions to parse 
+data into an infoset. This infoset is commonly converted into XML or
+JSON to enable the use of well-established XML or JSON technologies
+and libraries to consume, inspect, and manipulate fixed format data in
+existing solutions. Daffodil is also capable of serializing or
+"unparsing" data back to the original data format. The DFDL infoset
+can also be converted directly to/from the  data structures carried by
+data processing frameworks so as to bypass any XML/JSON overheads.
+
+For more information about Daffodil visit:
+
+https://daffodil.apache.org/
+
+Regards,
+The Apache Daffodil Team
+
 # Latest DFDL WG Call
 
 Updated by Steve Hanson 2021-04-15
