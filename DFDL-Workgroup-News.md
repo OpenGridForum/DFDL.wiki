@@ -2,7 +2,7 @@
 
 Updated by Steve Hanson 2021-11-16
 
-Minutes from call on 2021-10-14 may be found at https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-11-11_DFDL_WG_Call.pdf. Next call is 2021-12-09.
+Minutes from call on 2021-10-14 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-11-11_DFDL-WG-Call.pdf](https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-11-11_DFDL-WG-Call.pdf). Next call is 2021-12-09.
 
 
 # Apache Daffodil Release 3.1.0
