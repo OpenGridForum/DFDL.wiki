@@ -1,3 +1,33 @@
+# Apache Daffodil Release 3.2.0
+
+The Apache Daffodil community is pleased to announce the
+release of version 3.2.0.
+ 
+Notable changes in this release include Checksum and CRC capability
+via Daffodil-specific DFDL extensions using pluggable Jar files, Log4J support,
+miscellaneous bug fixes and improvements.
+ 
+Detailed release notes and downloads are available at:
+ 
+https://daffodil.apache.org/releases/3.2.0/
+ 
+Apache Daffodil is an open-source implementation of the DFDL
+specification that uses DFDL data descriptions to parse fixed format
+data into an infoset. This infoset is commonly converted into XML or
+JSON to enable the use of well-established XML or JSON technologies
+and libraries to consume, inspect, and manipulate fixed format data in
+existing solutions. Daffodil is also capable of serializing or
+"unparsing" data back to the original data format. The DFDL infoset
+can also be converted directly to/from the  data structures carried by
+data processing frameworks so as to bypass any XML/JSON overheads.
+ 
+For more information about Daffodil visit:
+ 
+https://daffodil.apache.org/
+ 
+Regards,
+The Apache Daffodil Team
+
 # Latest DFDL WG Call
 
 Updated by Steve Hanson 2021-11-16
