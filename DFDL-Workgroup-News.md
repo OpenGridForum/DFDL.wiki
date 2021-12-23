@@ -1,3 +1,35 @@
+# Apache Daffodil Release 3.2.1
+
+The Apache Daffodil community is pleased to announce the release of version 3.2.1
+ 
+This is an important patch release which supersedes the recent 3.2.0 release.
+
+All users should upgrade from 3.2.0 to 3.2.1, as it contains two important things:
+
+* Log4J dependency updated to 2.17.0 to fix two security CVEs
+* Fix to unparser checksum/crc calculation, an important experimental feature of 3.2.0 
+ 
+Detailed release notes and downloads are available at:
+ 
+https://daffodil.apache.org/releases/3.2.1/
+ 
+Apache Daffodil is an open-source implementation of the DFDL
+specification that uses DFDL data descriptions to parse fixed format
+data into an infoset. This infoset is commonly converted into XML or
+JSON to enable the use of well-established XML or JSON technologies
+and libraries to consume, inspect, and manipulate fixed format data in
+existing solutions. Daffodil is also capable of serializing or
+"unparsing" data back to the original data format. The DFDL infoset
+can also be converted directly to/from the  data structures carried by
+data processing frameworks so as to bypass any XML/JSON overheads.
+ 
+For more information about Daffodil visit:
+ 
+https://daffodil.apache.org/
+ 
+Regards,
+The Apache Daffodil Team
+
 # Apache Daffodil Release 3.2.0
 
 The Apache Daffodil community is pleased to announce the
