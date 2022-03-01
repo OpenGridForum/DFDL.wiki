@@ -1,3 +1,10 @@
+# Latest DFDL WG Call
+
+Updated by Steve Hanson 2022-03-01
+
+Minutes from call on 2022-02-24 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2022-02-24_DFDL-WG-Call.pdf](https://github.com/OpenGridForum/DFDL/blob/master/calls/2022-02-24_DFDL-WG-Call.pdf). Next call is 2022-03-10.
+
+
 # Apache Daffodil Release 3.2.1
 
 The Apache Daffodil community is pleased to announce the release of version 3.2.1
@@ -59,12 +66,6 @@ https://daffodil.apache.org/
  
 Regards,
 The Apache Daffodil Team
-
-# Latest DFDL WG Call
-
-Updated by Steve Hanson 2021-11-16
-
-Minutes from call on 2021-10-14 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-11-11_DFDL-WG-Call.pdf](https://github.com/OpenGridForum/DFDL/blob/master/calls/2021-11-11_DFDL-WG-Call.pdf). Next call is 2021-12-09.
 
 
 # Apache Daffodil Release 3.1.0
