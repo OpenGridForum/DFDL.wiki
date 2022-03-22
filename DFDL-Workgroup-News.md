@@ -1,3 +1,19 @@
+# Apache Daffodil Release 3.3.0
+
+The Apache Daffodil community is pleased to announce the release of version 3.3.0.
+
+Notable changes in this release include bug fixes, improvements, and a new charset.
+
+Detailed release notes and downloads are available at:
+
+https://daffodil.apache.org/releases/3.3.0/
+
+Apache Daffodil is an open-source implementation of the DFDL specification. 
+
+For more information about Daffodil visit:
+
+https://daffodil.apache.org/
+
 # Latest DFDL WG Call
 
 Updated by Steve Hanson 2022-03-01
