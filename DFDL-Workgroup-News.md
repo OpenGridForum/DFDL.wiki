@@ -1,3 +1,22 @@
+# Apache Daffodil VS Code Release 1.0.0
+
+The Apache Daffodil community is pleased to announce the release of version 1.0.0 of the Daffodil VS Code Extension.
+
+The Apache Daffodil VS Code Extension is an open-source extension that utilizes Apache Daffodil to allow users to interactively debug a DFDL schema inside of VS Code.
+
+This is the first official release of the Apache Daffodil VS Code Extension.
+
+Detailed release notes and downloads are available at:
+
+https://daffodil.apache.org/vscode/1.0.0/
+
+For more information about Daffodil visit:
+
+https://daffodil.apache.org/
+
+Regards,
+The Apache Daffodil Team
+
 # Apache Daffodil Release 3.3.0
 
 The Apache Daffodil community is pleased to announce the release of version 3.3.0.
