@@ -1,3 +1,9 @@
+# Latest DFDL WG Call
+
+Updated by Steve Hanson 2023-01-05
+
+Minutes from call on 2023-01-05 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-01-05_DFDL-WG-Call.md](https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-01-05_DFDL-WG-Call.md). Next call is 2023-01-19.
+
 # Apache Daffodil VS Code Extension 1.2.0 Released
 
 Updated by Mike Beckerle 2022-12-08
@@ -21,12 +27,6 @@ https://daffodil.apache.org/
 
 Regards,
 The Apache Daffodil Team
-
-# Latest DFDL WG Call
-
-Updated by Steve Hanson 2022-12-01
-
-Minutes from call on 2022-12-01 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2022/2022-12-01_DFDL-WG-Call.md](https://github.com/OpenGridForum/DFDL/blob/master/calls/2022/2022-12-01_DFDL-WG-Call.md). Next call is 2022-12-15.
 
 # Apache Daffodil Release 3.4.0 
 
