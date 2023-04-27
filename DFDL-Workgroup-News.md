@@ -1,8 +1,8 @@
 # Latest DFDL WG Call
 
-Updated by Steve Hanson 2023-04-13
+Updated by Steve Hanson 2023-04-27
 
-Minutes from call on 2023-04-13 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-04-13_DFDL-WG-Call.md](https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-04-13_DFDL-WG-Call.md). Next regular WG call is 2023-04-27. Next ISO call is 2023-04-20.
+Minutes from call on 2023-04-27 may be found at [https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-04-27_DFDL-WG-Call.md](https://github.com/OpenGridForum/DFDL/blob/master/calls/2023/2023-04-27_DFDL-WG-Call.md). Next regular WG call is 2023-05-11. Next ISO call is 2023-05-04.
 
 # Apache Daffodil VS Code Extension 1.2.0 Released
 
