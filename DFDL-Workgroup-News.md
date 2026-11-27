@@ -1,3 +1,28 @@
+# Apache Daffodil 4.3.0 Released
+
+The Apache Daffodil community is pleased to announce the
+release of version 4.3.0.
+
+Notable changes in this release include bug fixes and performance
+improvements, especially for unparsing.
+
+Detailed release notes and downloads are available at:
+
+https://daffodil.apache.org/releases/4.3.0/
+
+This release is accompanied by the release of Apache Daffodil SBT Plugin
+1.9.0, which includes some minor bug fixes.
+
+Detailed release notes and downloads for the plugin are available at:
+
+https://daffodil.apache.org/sbt/1.9.0/
+
+Apache Daffodil is an open-source implementation of the DFDL
+specification. For more information about Daffodil visit:
+
+https://daffodil.apache.org/
+
+
 # Apache Daffodil 3.10.0 Released
 
 The Apache Daffodil community is pleased to announce the
