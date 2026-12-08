@@ -1,3 +1,7 @@
+# W3C XProc 3.2 with DFDL Support - Nov 12, 2026
+
+The latest draft of XProc 3.2 includes steps ([https://spec.xproc.org/main/dfdl](https://spec.xproc.org/main/dfdl/)) for DFDL parsing and unparsing. It is up to XProc processors to determine which DFDL parsers are used.
+
 # Apache Daffodil 4.3.0 Released
 
 The Apache Daffodil community is pleased to announce the
